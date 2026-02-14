@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PrimeProduct Hub | Top Amazon Picks</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+header {
+    background: #232f3e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header p {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #ddd;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.card h3 {
+    margin: 15px 0 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #ff9900;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #e68a00;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #232f3e;
+    color: white;
+    margin-top: 40px;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>PrimeProduct Hub</h1>
+    <p>Top-Rated Amazon Products • Smart Buying Made Easy</p>
+</header>
+
+<div class="container">
+    <div class="products">
+
+        <!-- Product 1 -->
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Product 1">
+            <h3>Product Name 1</h3>
+            <p>Short description explaining why this product is great.</p>
+            <a href="PASTE_YOUR_AMAZON_AFFILIATE_LINK" target="_blank" class="btn">
+                View on Amazon
+            </a>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="card">
+            <img src="data:image/jpeg;base64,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" alt="Product 2">
+            <h3>Product Name 2</h3>
+            <p>Short description explaining why this product is useful.</p>
+            <a href="PASTE_YOUR_AMAZON_AFFILIATE_LINK" target="_blank" class="btn">
+                Check Price
+            </a>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Product 3">
+            <h3>Acne Treatment Face Wash, Salicylic Acid Cleanser with Purifying Clay, Niacinamide, and Ceramides, Pore Control and Blackhead Remover,</h3>
+            <p>Developed with dermatologists, a gel-to-foam cleanser with 2% salicylic acid and purifying clay to remove dirt & excess oil, clean pores, gently exfoliate, and deeply reduce oiliness while helping to not disrupt the protective skin barrier or cause dryness and discomfort with 3 essential ceramides. Featuring Oil-Absorbing Technology to minimize visible shine. Formulated to clear acne, reduce blackheads, and improve the appearance of pores.
+
+•Non-Comedogenic
+•Paraben-free
+•Fragrance-free
+•Allergy tested
+
+Key Ingredients:
+•2% Salicylic acid: Treats acne and penetrates pores to help prevent new breakouts
+•Hectorite clay: Helps absorb oil and helps skin look less shiny
+•Ceramides: Essential for healthy skin, ceramides help restore and maintain the skin’s natural barrier.</p>
+            <a href="https://amzn.to/4ctc6xq" target="_blank" class="btn">
+                Buy Now
+            </a>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 PrimeProduct Hub | As an Amazon Associate, I earn from qualifying purchases.</p>
+</footer>
+
+</body>
+</html>
